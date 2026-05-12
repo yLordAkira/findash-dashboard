@@ -1,3 +1,27 @@
+## Acesse o FinDash Online
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Status-Online-00CDBD?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Deploy-Vercel-black?style=for-the-badge&logo=vercel" />
+<img src="https://img.shields.io/badge/Projeto-Responsivo-0EA5E9?style=for-the-badge" />
+
+<br/><br/>
+
+### FinDash Dashboard
+
+Controle financeiro moderno, visual e responsivo.
+
+<br/>
+
+[![Acessar Projeto](https://img.shields.io/badge/ACESSAR%20DASHBOARD-00CDBD?style=for-the-badge&logo=vercel&logoColor=white)](https://findash-dashboard-theta.vercel.app/)
+
+<br/><br/>
+
+**Clique no botão acima para testar o projeto online.**
+
+</div>
+
 # FinDash
 
 FinDash é um dashboard financeiro pessoal moderno para organizar receitas, despesas, economia, cartão de crédito, metas financeiras e movimentações em uma interface clara, responsiva e visualmente profissional.
