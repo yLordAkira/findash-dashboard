@@ -28,7 +28,9 @@ O projeto foi criado para uso local, sem backend e sem autenticação. Os dados 
 
 Confira a demonstração completa do FinDash no YouTube:
 
-[![Demo do FinDash](https://img.shields.io/badge/YouTube-Ver%20Demo-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/watch?v=MzB8A8kdh7s)
+[![Demo do FinDash](https://img.youtube.com/vi/MzB8A8kdh7s/maxresdefault.jpg)](https://www.youtube.com/watch?v=MzB8A8kdh7s)
+
+[![YouTube](https://img.shields.io/badge/YouTube-Ver%20Demo-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/watch?v=MzB8A8kdh7s)
 
 ## Como Utilizar
 
